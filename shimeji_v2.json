@@ -1,5 +1,71 @@
 [
   {
+    "id": 4039,
+    "name": "3D Fiesta Axolotl",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "new",
+    "priority": 126,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 4038,
+    "name": "3D Baby Dragon",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "new",
+    "priority": 127,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 4037,
+    "name": "3D Red Panda",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 128,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 4036,
+    "name": "3D Avocado Buddy",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 129,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 4035,
+    "name": "3D Iced Coffee Bear",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 130,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 4034,
+    "name": "3D Strawberry Cow",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 131,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
     "id": 4033,
     "name": "3D Polar Bear Scarf",
     "category": "3D Pets",
