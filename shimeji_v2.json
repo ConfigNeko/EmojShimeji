@@ -1,5 +1,148 @@
 [
   {
+    "id": 3021,
+    "name": "Cupid Capybara",
+    "category": "Valentine",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "new",
+    "priority": 29,
+    "isTrending": false,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 3022,
+    "name": "Love Axolotl",
+    "category": "Valentine",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "new",
+    "priority": 28,
+    "isTrending": false,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 3016,
+    "name": "Lucky Envelope Buddy",
+    "category": "Lunar New Year",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "new",
+    "priority": 30,
+    "isTrending": false,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 3014,
+    "name": "Wealth Capybara",
+    "category": "Lunar New Year",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "new",
+    "priority": 32,
+    "isTrending": false,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 3013,
+    "name": "Lucky Sheep 2027",
+    "category": "Lunar New Year",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "new",
+    "priority": 33,
+    "isTrending": false,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 3012,
+    "name": "Sparkler Cat 2027",
+    "category": "New Year",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "new",
+    "priority": 34,
+    "isTrending": false,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 3011,
+    "name": "Party Capybara 2027",
+    "category": "New Year",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "new",
+    "priority": 35,
+    "isTrending": false,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 2028,
+    "name": "Little Ghost",
+    "category": "Cute Aesthetic",
+    "author": "nekosoft",
+    "group": "cute",
+    "tag": "new",
+    "priority": 96,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 2026,
+    "name": "Boba Tea Buddy",
+    "category": "Cute Aesthetic",
+    "author": "nekosoft",
+    "group": "meme",
+    "tag": "new",
+    "priority": 96,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 2007,
+    "name": "Chaos Goose",
+    "category": "Cozy Animals",
+    "author": "nekosoft",
+    "group": "meme",
+    "tag": "hot",
+    "priority": 97,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 2004,
+    "name": "Maxwell Cat",
+    "category": "Meme Cats",
+    "author": "nekosoft",
+    "group": "cute",
+    "tag": "hot",
+    "priority": 97,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 3005,
+    "name": "Noel Corgi",
+    "category": "Christmas",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "hot",
+    "priority": 95,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 3004,
+    "name": "Frosty Snowman",
+    "category": "Christmas",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "hot",
+    "priority": 96,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
     "id": 2027,
     "name": "Gothic Bunny",
     "category": "Pastel & Gothic",
@@ -275,28 +418,6 @@
     "createdAt": "2026-12-08"
   },
   {
-    "id": 2028,
-    "name": "Little Ghost",
-    "category": "Cute Aesthetic",
-    "author": "nekosoft",
-    "group": "cute",
-    "tag": "new",
-    "priority": 93,
-    "isTrending": true,
-    "createdAt": "2026-12-08"
-  },
-  {
-    "id": 2026,
-    "name": "Boba Tea Buddy",
-    "category": "Cute Aesthetic",
-    "author": "nekosoft",
-    "group": "meme",
-    "tag": "new",
-    "priority": 93,
-    "isTrending": true,
-    "createdAt": "2026-12-08"
-  },
-  {
     "id": 2010,
     "name": "Pastel Slime",
     "category": "Cozy Animals",
@@ -319,17 +440,6 @@
     "createdAt": "2026-12-08"
   },
   {
-    "id": 2007,
-    "name": "Chaos Goose",
-    "category": "Cozy Animals",
-    "author": "nekosoft",
-    "group": "meme",
-    "tag": "hot",
-    "priority": 96,
-    "isTrending": true,
-    "createdAt": "2026-12-08"
-  },
-  {
     "id": 2005,
     "name": "OIIA Cat",
     "category": "Meme Cats",
@@ -337,17 +447,6 @@
     "group": "meme",
     "tag": "hot",
     "priority": 98,
-    "isTrending": true,
-    "createdAt": "2026-12-08"
-  },
-  {
-    "id": 2004,
-    "name": "Maxwell Cat",
-    "category": "Meme Cats",
-    "author": "nekosoft",
-    "group": "cute",
-    "tag": "hot",
-    "priority": 97,
     "isTrending": true,
     "createdAt": "2026-12-08"
   },
