@@ -1,9 +1,10 @@
 {
-  "catalogVersion": 9,
-  "updatedAt": "2026-12-08T08:12:29Z",
+  "catalogVersion": 10,
+  "updatedAt": "2026-12-08T08:47:21Z",
   "shimejiUrl": "https://raw.githubusercontent.com/ConfigNeko/EmojShimeji/main/shimeji_v2.json",
   "featuredGroups": [
     "seasonal",
+    "3d",
     "trending",
     "new",
     "cute",
