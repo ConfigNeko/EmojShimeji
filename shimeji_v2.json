@@ -1,5 +1,71 @@
 [
   {
+    "id": 4045,
+    "name": "3D Idol Bunny",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "new",
+    "priority": 132,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 4044,
+    "name": "3D Silly Goose",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 133,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 4043,
+    "name": "3D Baby Otter",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "new",
+    "priority": 134,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 4042,
+    "name": "3D Dino Puppy",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 135,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 4041,
+    "name": "3D Love Teddy Bear",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 136,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 4040,
+    "name": "3D Cupid Cat",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 137,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
     "id": 4039,
     "name": "3D Fiesta Axolotl",
     "category": "3D Pets",
