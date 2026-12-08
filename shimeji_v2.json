@@ -1,5 +1,71 @@
 [
   {
+    "id": 4015,
+    "name": "3D Mushroom Frog",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "new",
+    "priority": 101,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 4014,
+    "name": "3D Shark Cat",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 102,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 4013,
+    "name": "3D Highland Cow",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "new",
+    "priority": 103,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 4012,
+    "name": "3D Raccoon",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 104,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 4011,
+    "name": "3D Golden Retriever",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 105,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 4010,
+    "name": "3D Black Cat",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 106,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
     "id": 4009,
     "name": "3D Santa Cat",
     "category": "3D Pets",
