@@ -1,5 +1,71 @@
 [
   {
+    "id": 4033,
+    "name": "3D Polar Bear Scarf",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "new",
+    "priority": 120,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 4032,
+    "name": "3D Elf Corgi",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 121,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 4031,
+    "name": "3D Cozy Penguin",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "new",
+    "priority": 122,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 4030,
+    "name": "3D Snowman",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 123,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 4029,
+    "name": "3D Gingerbread Bear",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 124,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 4028,
+    "name": "3D Reindeer",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 125,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
     "id": 4027,
     "name": "3D Skeleton Kitty",
     "category": "3D Pets",
@@ -204,7 +270,7 @@
     "author": "nekosoft",
     "group": "3d",
     "tag": "hot",
-    "priority": 92,
+    "priority": 119,
     "isTrending": true,
     "createdAt": "2026-12-08"
   },
