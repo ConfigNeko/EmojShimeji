@@ -1,5 +1,104 @@
 [
   {
+    "id": 2027,
+    "name": "Gothic Bunny",
+    "category": "Pastel & Gothic",
+    "author": "nekosoft",
+    "group": "cute",
+    "tag": "hot",
+    "priority": 98,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 2006,
+    "name": "Pink Axolotl",
+    "category": "Cozy Animals",
+    "author": "nekosoft",
+    "group": "cute",
+    "tag": "new",
+    "priority": 98,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 2008,
+    "name": "Fluffy Gremlin",
+    "category": "Plushie Monster",
+    "author": "nekosoft",
+    "group": "cute",
+    "tag": "hot",
+    "priority": 99,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 2003,
+    "name": "Banana Cat",
+    "category": "Meme Cats",
+    "author": "nekosoft",
+    "group": "cute",
+    "tag": "hot",
+    "priority": 99,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 2001,
+    "name": "Capybara Yuzu",
+    "category": "Capybara",
+    "author": "nekosoft",
+    "group": "cute",
+    "tag": "hot",
+    "priority": 100,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 3003,
+    "name": "Rudolph Reindeer",
+    "category": "Christmas",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "hot",
+    "priority": 97,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 3002,
+    "name": "Noel Cat",
+    "category": "Christmas",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "hot",
+    "priority": 98,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 3001,
+    "name": "Santa Claus",
+    "category": "Christmas",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "hot",
+    "priority": 99,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 2030,
+    "name": "Santa Capybara",
+    "category": "Christmas",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "hot",
+    "priority": 100,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
     "id": 2025,
     "name": "The Lamb",
     "category": "Cult of the Lamb",
@@ -165,17 +264,6 @@
     "createdAt": "2026-12-08"
   },
   {
-    "id": 2030,
-    "name": "Santa Capybara",
-    "category": "Seasonal",
-    "author": "nekosoft",
-    "group": "seasonal",
-    "tag": "new",
-    "priority": 97,
-    "isTrending": true,
-    "createdAt": "2026-12-08"
-  },
-  {
     "id": 2029,
     "name": "Pixel Lo-fi Cat",
     "category": "Pixel Pets",
@@ -194,17 +282,6 @@
     "group": "cute",
     "tag": "new",
     "priority": 93,
-    "isTrending": true,
-    "createdAt": "2026-12-08"
-  },
-  {
-    "id": 2027,
-    "name": "Gothic Bunny",
-    "category": "Pastel & Gothic",
-    "author": "nekosoft",
-    "group": "cute",
-    "tag": "hot",
-    "priority": 96,
     "isTrending": true,
     "createdAt": "2026-12-08"
   },
@@ -242,17 +319,6 @@
     "createdAt": "2026-12-08"
   },
   {
-    "id": 2008,
-    "name": "Fluffy Gremlin",
-    "category": "Plushie Monster",
-    "author": "nekosoft",
-    "group": "cute",
-    "tag": "hot",
-    "priority": 99,
-    "isTrending": true,
-    "createdAt": "2026-12-08"
-  },
-  {
     "id": 2007,
     "name": "Chaos Goose",
     "category": "Cozy Animals",
@@ -260,17 +326,6 @@
     "group": "meme",
     "tag": "hot",
     "priority": 96,
-    "isTrending": true,
-    "createdAt": "2026-12-08"
-  },
-  {
-    "id": 2006,
-    "name": "Pink Axolotl",
-    "category": "Cozy Animals",
-    "author": "nekosoft",
-    "group": "cute",
-    "tag": "new",
-    "priority": 95,
     "isTrending": true,
     "createdAt": "2026-12-08"
   },
@@ -297,17 +352,6 @@
     "createdAt": "2026-12-08"
   },
   {
-    "id": 2003,
-    "name": "Banana Cat",
-    "category": "Meme Cats",
-    "author": "nekosoft",
-    "group": "cute",
-    "tag": "hot",
-    "priority": 99,
-    "isTrending": true,
-    "createdAt": "2026-12-08"
-  },
-  {
     "id": 2002,
     "name": "Capybara Backpack",
     "category": "Capybara",
@@ -315,17 +359,6 @@
     "group": "cute",
     "tag": "new",
     "priority": 98,
-    "isTrending": true,
-    "createdAt": "2026-12-08"
-  },
-  {
-    "id": 2001,
-    "name": "Capybara Yuzu",
-    "category": "Capybara",
-    "author": "nekosoft",
-    "group": "cute",
-    "tag": "hot",
-    "priority": 100,
     "isTrending": true,
     "createdAt": "2026-12-08"
   },
