@@ -1,5 +1,104 @@
 [
   {
+    "id": 3034,
+    "name": "Clover Bear",
+    "category": "St. Patrick",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "new",
+    "priority": 12,
+    "isTrending": false,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 3033,
+    "name": "Sakura Capybara",
+    "category": "Spring Sakura",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "new",
+    "priority": 13,
+    "isTrending": false,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 3032,
+    "name": "Sakura Cat",
+    "category": "Spring Sakura",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "new",
+    "priority": 14,
+    "isTrending": false,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 3031,
+    "name": "Easter Chick",
+    "category": "Easter",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "new",
+    "priority": 15,
+    "isTrending": false,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 3030,
+    "name": "Easter Bunny",
+    "category": "Easter",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "new",
+    "priority": 16,
+    "isTrending": false,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 3029,
+    "name": "Lantern Capybara",
+    "category": "Lunar New Year",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "new",
+    "priority": 17,
+    "isTrending": false,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 3028,
+    "name": "Apricot Blossom Cat",
+    "category": "Lunar New Year",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "new",
+    "priority": 18,
+    "isTrending": false,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 3027,
+    "name": "Banh Chung Buddy",
+    "category": "Lunar New Year",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "new",
+    "priority": 19,
+    "isTrending": false,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 3017,
+    "name": "Blossom Bunny",
+    "category": "Lunar New Year",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "new",
+    "priority": 27,
+    "isTrending": false,
+    "createdAt": "2026-12-08"
+  },
+  {
     "id": 3018,
     "name": "Fortune Maneki Cat",
     "category": "Lunar New Year",
