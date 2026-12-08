@@ -1,5 +1,93 @@
 [
   {
+    "id": 3018,
+    "name": "Fortune Maneki Cat",
+    "category": "Lunar New Year",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "new",
+    "priority": 26,
+    "isTrending": false,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 3026,
+    "name": "Choco Bunny",
+    "category": "Valentine",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "new",
+    "priority": 20,
+    "isTrending": false,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 3025,
+    "name": "Love Corgi",
+    "category": "Valentine",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "new",
+    "priority": 21,
+    "isTrending": false,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 3024,
+    "name": "Rose Kitty",
+    "category": "Valentine",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "new",
+    "priority": 22,
+    "isTrending": false,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 3023,
+    "name": "Strawberry Bear",
+    "category": "Valentine",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "new",
+    "priority": 23,
+    "isTrending": false,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 3020,
+    "name": "Confetti Corgi 2027",
+    "category": "New Year",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "new",
+    "priority": 24,
+    "isTrending": false,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 3019,
+    "name": "Disco Duck 2027",
+    "category": "New Year",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "new",
+    "priority": 25,
+    "isTrending": false,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 3015,
+    "name": "Lion Dance Cat",
+    "category": "Lunar New Year",
+    "author": "nekosoft",
+    "group": "seasonal",
+    "tag": "new",
+    "priority": 31,
+    "isTrending": false,
+    "createdAt": "2026-12-08"
+  },
+  {
     "id": 3021,
     "name": "Cupid Capybara",
     "category": "Valentine",
