@@ -1,5 +1,71 @@
 [
   {
+    "id": 4027,
+    "name": "3D Skeleton Kitty",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "new",
+    "priority": 113,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 4026,
+    "name": "3D Sugar Skull Cat",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 114,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 4025,
+    "name": "3D Ghost Puppy",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "new",
+    "priority": 115,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 4024,
+    "name": "3D Cute Vampire Bat",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 116,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 4023,
+    "name": "3D Little Witch Bunny",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 117,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": 4022,
+    "name": "3D Pumpkin Cat",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 118,
+    "isTrending": true,
+    "createdAt": "2026-12-08"
+  },
+  {
     "id": 4021,
     "name": "3D French Bulldog",
     "category": "3D Pets",
