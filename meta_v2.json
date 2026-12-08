@@ -1,14 +1,14 @@
 {
-  "catalogVersion": 4,
-  "updatedAt": "2026-12-08T02:12:23Z",
+  "catalogVersion": 5,
+  "updatedAt": "2026-12-08T02:27:00Z",
   "shimejiUrl": "https://raw.githubusercontent.com/ConfigNeko/EmojShimeji/main/shimeji_v2.json",
   "featuredGroups": [
+    "seasonal",
     "trending",
     "new",
     "cute",
     "anime",
     "games",
-    "meme",
-    "seasonal"
+    "meme"
   ]
 }
