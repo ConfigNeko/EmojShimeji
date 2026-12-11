@@ -1,5 +1,71 @@
 [
   {
+    "id": 4051,
+    "name": "3D Rainbow Frog",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "new",
+    "priority": 138,
+    "isTrending": true,
+    "createdAt": "2026-12-11"
+  },
+  {
+    "id": 4050,
+    "name": "3D Leprechaun Corgi",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "new",
+    "priority": 139,
+    "isTrending": true,
+    "createdAt": "2026-12-11"
+  },
+  {
+    "id": 4049,
+    "name": "3D Lucky Clover Cat",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 140,
+    "isTrending": true,
+    "createdAt": "2026-12-11"
+  },
+  {
+    "id": 4048,
+    "name": "3D Fireworks Bunny",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "new",
+    "priority": 141,
+    "isTrending": true,
+    "createdAt": "2026-12-11"
+  },
+  {
+    "id": 4047,
+    "name": "3D Champagne Corgi",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 142,
+    "isTrending": true,
+    "createdAt": "2026-12-11"
+  },
+  {
+    "id": 4046,
+    "name": "3D Party Cat 2027",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 143,
+    "isTrending": true,
+    "createdAt": "2026-12-11"
+  },
+  {
     "id": 4045,
     "name": "3D Idol Bunny",
     "category": "3D Pets",
