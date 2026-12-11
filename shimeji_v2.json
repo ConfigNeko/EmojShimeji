@@ -1,5 +1,71 @@
 [
   {
+    "id": 4057,
+    "name": "3D Star Spangled Cat",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "new",
+    "priority": 144,
+    "isTrending": true,
+    "createdAt": "2026-12-11"
+  },
+  {
+    "id": 4056,
+    "name": "3D Uncle Sam Corgi",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 145,
+    "isTrending": true,
+    "createdAt": "2026-12-11"
+  },
+  {
+    "id": 4055,
+    "name": "3D Liberty Eagle",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 146,
+    "isTrending": true,
+    "createdAt": "2026-12-11"
+  },
+  {
+    "id": 4054,
+    "name": "3D Pastel Chick",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "new",
+    "priority": 147,
+    "isTrending": true,
+    "createdAt": "2026-12-11"
+  },
+  {
+    "id": 4053,
+    "name": "3D Sakura Cat",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 148,
+    "isTrending": true,
+    "createdAt": "2026-12-11"
+  },
+  {
+    "id": 4052,
+    "name": "3D Easter Bunny",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 149,
+    "isTrending": true,
+    "createdAt": "2026-12-11"
+  },
+  {
     "id": 4051,
     "name": "3D Rainbow Frog",
     "category": "3D Pets",
