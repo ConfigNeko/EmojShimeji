@@ -1,5 +1,60 @@
 [
   {
+    "id": 4062,
+    "name": "3D Maple Corgi",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "new",
+    "priority": 151,
+    "isTrending": true,
+    "createdAt": "2026-12-11"
+  },
+  {
+    "id": 4061,
+    "name": "3D Acorn Squirrel",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "new",
+    "priority": 152,
+    "isTrending": true,
+    "createdAt": "2026-12-11"
+  },
+  {
+    "id": 4060,
+    "name": "3D Baby Turkey",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 153,
+    "isTrending": true,
+    "createdAt": "2026-12-11"
+  },
+  {
+    "id": 4059,
+    "name": "3D Cozy Fox",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 154,
+    "isTrending": true,
+    "createdAt": "2026-12-11"
+  },
+  {
+    "id": 4058,
+    "name": "3D Pumpkin Spice Cat",
+    "category": "3D Pets",
+    "author": "nekosoft",
+    "group": "3d",
+    "tag": "hot",
+    "priority": 155,
+    "isTrending": true,
+    "createdAt": "2026-12-11"
+  },
+  {
     "id": 4057,
     "name": "3D Star Spangled Cat",
     "category": "3D Pets",
